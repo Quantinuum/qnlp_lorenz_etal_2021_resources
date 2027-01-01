@@ -37,7 +37,7 @@ Finally, running the notebook `mc_task_simulation.ipynb` or `rp_task_simulation.
 For further help see: 
 
 * for `discopy`: https://discopy.readthedocs.io/en/main/index.html
-* for `pytket`: https://cqcl.github.io/pytket/build/html/index.html
+* for `pytket` : https://quantinuum.com
 * for `qiskit`: https://qiskit.org/documentation/
-* for `lambeq`: https://cqcl.github.io/lambeq/index.html
+* for `lambeq` : https://docs.quantinuum.com/lambeq/
 
